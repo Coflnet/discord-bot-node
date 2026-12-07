@@ -1,3 +1,4 @@
+All features relevant were moved to https://github.com/Coflnet/DiscordBot
 
 # Coflnet bot
 
